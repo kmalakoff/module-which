@@ -1,6 +1,6 @@
 import path from 'path';
 import which from 'which';
-import prependEnvPath from './prependEnvPath.ts';
+import prependEnvPath from './prepend-env-path.ts';
 
 const NODES = ['node', 'node.exe', 'node.cmd'];
 

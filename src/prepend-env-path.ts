@@ -10,7 +10,7 @@ import type { PrependResult, WhichOptions } from './types.ts';
 const _require = typeof require !== 'undefined' && require !== global.require ? require : Module.createRequire(import.meta.url);
 const __dirname = path.dirname(typeof __filename !== 'undefined' && __filename !== global.__filename ? __filename : url.fileURLToPath(import.meta.url));
 const binPath = path.join(__dirname, '..', '..', 'node_modules', '.bin');
-const modulePaths = _require('./modulePaths.cjs');
+const modulePaths = _require('./module-paths.cjs');
 
 export default function prependPath(options: WhichOptions = {}): PrependResult {
   const env = options.env || process.env;
